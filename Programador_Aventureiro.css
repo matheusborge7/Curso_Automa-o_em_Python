@@ -1,0 +1,21 @@
+/* Seletor de ID e Classes */
+#titulo {
+background-color: cyan;
+}
+
+#subtitulo,
+#texto-intro{
+    background-color: blue;
+}
+
+h1#titulo {
+    background-color: purple;
+}
+
+#lista-beneficios {
+    background-color: lightpink;
+}
+
+#tipos-de-acesso {
+    background-color: deeppink;
+}
