@@ -1,0 +1,20 @@
+/* Combinadores CSS */
+section section{
+    background-color: blueviolet;
+}
+
+section p strong{
+    background-color: brown;
+}
+
+section#top2 p strong{
+    background-color: yellow;
+}
+
+section#top2 li{
+    background-color: aqua;
+}
+
+#top7 .elementor-element .elementor-heading-title {
+    background-color: green;
+}

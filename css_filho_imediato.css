@@ -1,0 +1,18 @@
+/* Seletor de filho imediato */
+/* Sempre que tem uma tag abaixo da outra ela é um filho imediato */
+
+p > strong {
+    background-color: yellow;
+}
+
+div > p {
+    background-color: red;
+}
+
+li > p {
+    background-color: green;
+}
+
+li > span {
+    background-color: orange;
+}
